@@ -1,1 +1,1 @@
-Test ![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/ELN-1.png?raw=true)
+https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/ELN-1.png?raw=true
