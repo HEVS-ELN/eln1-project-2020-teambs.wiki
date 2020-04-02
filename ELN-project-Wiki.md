@@ -49,8 +49,15 @@ On peut donc voir que la valeur de Rpr et de Cpr dépend de la fréquence.
 
 8) Grâce au logiciel LTSpice, nous pouvons simuler la valeur de la tension V2 en fonction des valeurs de Rpr et Cpr choisies. 
 
-9) Nous avons décidé de garder une résistance de 10 [KOhm] pour R1. 
+9) Nous avons décidé de garder une résistance de 10 [KOhm] pour R1. Cela nous donne le circuit suivant : 
+
+![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/LTSpiceProbe.JPG?raw=true)
+
 
 10) Résultat de la simulation : 
+
+
+
+
 
 
