@@ -29,7 +29,9 @@ Et pour Cpr :
 
 ![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/Cpr_sans_Cscope.JPG?raw=true)
 
-6) Dans la réalité, on ne peut pas négliger l'influence de. Vous que nous avons Cpr en parallèle avec Cscope, ce que nous mesurons n'est donc pas Cpr, mais Cpr+Cscope. C'est pourquoi il faut soustraire la valeur de Cscope pour trouver notre vrai Cpr
+On aperçoit donc 5 courbes par valeur mesurée ce qui correspond à 5 mesures de terreau de différente humidité. 
+
+6) Dans la réalité, on ne peut pas négliger l'influence de Cscope et Rscope. Vous que nous avons Cpr en parallèle avec Cscope, ce que nous mesurons n'est donc pas Cpr, mais Cpr+Cscope. C'est pourquoi il faut soustraire la valeur de Cscope pour trouver notre vrai Cpr
 
 Rpr en prenant compte de Cpr et Rpr : 
 
