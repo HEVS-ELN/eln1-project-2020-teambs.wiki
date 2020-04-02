@@ -20,3 +20,20 @@ La première partie du travail à réaliser consiste à simuler le fonctionnemen
 4) Similairement, nous avons exprimé la valeur de la capacité Cpr en fonction de la phase de V2, de sa fréquence, de R1 et de Rpr : 
 
 ![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/ELN-point4.JPG?raw=true)
+
+5) Une fois ces expressions trouvées, nous les avons plotées sur MATLAB, dans un premier temps en ignorant l'influence de Cscope et Rscope, ce qui nous donne les graphe suivant pour Rpr : 
+
+![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/Rpr_sans_Rscope.JPG?raw=true)
+
+Et pour Cpr : 
+
+![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/Cpr_sans_Cscope.JPG?raw=true)
+
+6) Dans la réalité, on ne peut pas négliger l'influence de. Vous que nous avons Cpr en parallèle avec Cscope, ce que nous mesurons n'est donc pas Cpr, mais Cpr+Cscope. C'est pourquoi il faut soustraire la valeur de Cscope pour trouver notre vrai Cpr
+
+Rpr en prenant compte de Cpr et Rpr : 
+
+![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/Rpr_avec_Rscope.JPG?raw=true)
+
+Et pour Cpr : 
+![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/Cpr_avec_Cscope.JPG?raw=true)
