@@ -13,11 +13,11 @@ La première partie du travail à réaliser consiste à simuler le fonctionnemen
 
 ![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/ELN-point2.JPG?raw=true)
 
-3) Pour notre simulation sur Matlab, nous avons besoin d'exprimer la valeur de la résistance Rpr en fonction de la phase et de l'amplitude de V2, ainsi que de la résistance R1, ce qui nous donne :  
+3) Pour notre simulation sur Matlab, nous avons besoin d'exprimer la valeur de la résistance Rpr en fonction de la phase et de l'amplitude de V2/V1, ainsi que de la résistance R1, ce qui nous donne :  
 
 ![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/ELN-point3.JPG?raw=true)
 
-4) Similairement, nous avons exprimé la valeur de la capacité Cpr en fonction de la phase de V2, de sa fréquence, de R1 et de Rpr : 
+4) Similairement, nous avons exprimé la valeur de la capacité Cpr en fonction de la phase de V2/V1, de sa fréquence, de R1 et de Rpr : 
 
 ![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/ELN-point4.JPG?raw=true)
 
