@@ -42,8 +42,6 @@ Et pour Cpr :
 
 On peut donc voir que la valeur de Rpr et de Cpr dépend de la fréquence. Nous avons tout d'abord choisi de travailler avec une fréquence de 1 KHz, ce qui nous donne les valeurs suivantes : 
 
-Mesure 1 : Rpr = 1,2136 [MOhm] , Cpr = 82,2 [pF]
-Mesure 2 : Rpr = 39,26 [KOhm] , Cpr = 3,63 [nF]
-Mesure 3 : Rpr = 14,9 [KOhm] , Cpr = 8,83 [nF]
-Mesure 4 : Rpr = 9,55 [KOhm] , Cpr = 13,87 [nF]
-Mesure 5 : Rpr = 1,16 [KOhm] , Cpr = 3,63 [nF]
+![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/matlabMeasures-1000Hz.JPG?raw=true)
+
+
