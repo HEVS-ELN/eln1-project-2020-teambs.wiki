@@ -54,8 +54,9 @@ On peut donc voir que la valeur de Rpr et de Cpr dépend de la fréquence.
 ![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/LTSpiceProbe.JPG?raw=true)
 
 
-10) Résultat de la simulation : 
+10) On mesure V2 pour les cinq configurations de Rpr et Cpr du tableau ci-dessus, ce qui nous donne le résultat suivant : 
 
+![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/LTSpiceSimul.JPG?raw=true)
 
 
 
