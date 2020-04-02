@@ -41,8 +41,16 @@ Rpr en prenant compte de Cpr et Rpr :
 Et pour Cpr : 
 ![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/Cpr_avec_Cscope.JPG?raw=true)
 
-On peut donc voir que la valeur de Rpr et de Cpr dépend de la fréquence. Nous avons tout d'abord choisi de travailler avec une fréquence de 1 KHz, ce qui nous donne les valeurs suivantes : 
+On peut donc voir que la valeur de Rpr et de Cpr dépend de la fréquence. 
+
+7) Nous avons tout d'abord choisi de travailler avec une fréquence de 1 KHz, ce qui nous donne les valeurs suivantes : 
 
 ![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/matlabMeasures-1000Hz.JPG?raw=true)
+
+8) Grâce au logiciel LTSpice, nous pouvons simuler la valeur de la tension V2 en fonction des valeurs de Rpr et Cpr choisies. 
+
+9) Nous avons décidé de garder une résistance de 10 [KOhm] pour R1. 
+
+10) Résultat de la simulation : 
 
 
