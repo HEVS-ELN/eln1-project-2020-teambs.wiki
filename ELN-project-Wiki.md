@@ -2,7 +2,7 @@
 
 Le but du projet est de réaliser un circuit électronique qui sert à mesurer l'humidité d'un terreau. Celui-ci peut avoir un taux d'humidité allant de terre séchée au four à sol complètement noyé. 
 
-La première partie du travail à réaliser consiste à simuler le fonctionnement de la sonde. Le circuit est modélisé selon le schéma suivant : 
+La première partie du travail à réaliser consiste à simuler le fonctionnement de la sonde en prenant quelques mesures. Le circuit est modélisé selon le schéma suivant : 
 
 ![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/Circuit1.JPG?raw=true)
 
