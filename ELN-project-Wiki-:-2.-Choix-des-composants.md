@@ -4,7 +4,7 @@ Pour notre circuit, nous avons besoin de choisir une référence de tension. Nou
 
 Lien : https://www.mouser.ch/ProductDetail/?qs=QbsRYf82W3EknGVoFEG5Fw%3D%3D
 
-Il est également d'utiliser des Ampli OP pour diminuer la tension d'entrée de notre circuit afin d'éviter l’électrolyse de l'eau. 
+Il est également d'utiliser des Ampli OP pour diminuer la tension d'entrée de notre circuit afin d'éviter l’électrolyse de l'eau, nous avons voulu rester en dessous de 200mV, et nous avons donc pris un gain de 1/10 sur notre premier ampli.
 
 Tout d'abord, en simulant nous nous sommes rendus compte qu'il fallait utiliser un Slew rate et un Gain bandwith assez élevé pour avoir un signal bien carré sur la sortie à mesurer. Avec un Slew rate de 4,5 V/us et un GBW de 10 Megaohms, nous avons un signal satisfaisant : 
 
@@ -17,3 +17,7 @@ Nous avons donc besoin de 2 ampli OP, nous avons choisi le dual channel suivant 
 Lien : https://www.mouser.ch/ProductDetail/?qs=xZ%2FP%252Ba9zWqaU8Tj%252BR1rwxQ%3D%3D
 
 Il est important de noter que le signal de sortie doit ensuite être ré-amplifiée pour aller sur le GPIO. Cette tension de sortie ne doit pas dépasser 0,6 V. 
+
+Sur la simulation ci-dessus, on remarque qu'on a des plages de mesures variant entre 0 et environ 160mv. On peut prendre un gain de 3 et rester en dessous de 600Mv.
+
+Cela nous donne le circuit suivant : 
