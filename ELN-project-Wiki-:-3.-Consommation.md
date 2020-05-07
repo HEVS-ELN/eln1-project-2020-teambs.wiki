@@ -1,1 +1,1 @@
-lol
+On va maintenant s'intéresser à la consommation de notre circuit et de la manière dont on va prendre les mesures. Cela permettra aussi de prendre une batterie adaptée pour ne pas avoir besoin d'en changer trop souvent 
