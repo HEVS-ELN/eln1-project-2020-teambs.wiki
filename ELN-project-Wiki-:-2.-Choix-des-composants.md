@@ -18,6 +18,15 @@ Lien : https://www.mouser.ch/ProductDetail/?qs=xZ%2FP%252Ba9zWqaU8Tj%252BR1rwxQ%
 
 Il est important de noter que le signal de sortie doit ensuite être ré-amplifiée pour aller sur le GPIO. Cette tension de sortie ne doit pas dépasser 0,6 V. 
 
-Sur la simulation ci-dessus, on remarque qu'on a des plages de mesures variant entre 0 et environ 160mv. On peut prendre un gain de 3 et rester en dessous de 600Mv.
+Sur la simulation ci-dessus, on remarque qu'on est en dessous de 0,6V. On peut prendre un gain de 5 et rester en dessous de 600Mv.
 
-Cela nous donne le circuit suivant : 
+Sortie simulée : 
+
+![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/Sortie_amplifi%C3%A9e.png?raw=true)
+
+On voit que peu importe l'humidité de la terre, on reste en dessous de 600 mV. 
+
+Le circuit complet est le suivant : 
+
+![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/Circuit-LTSpice.PNG?raw=true)
+
