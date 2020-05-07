@@ -6,5 +6,6 @@ Tout d'abord le processeur reste allumé en mode sleep la plupart du temps. On c
 
 Ce qui donne une conso de 0,6 uA. Il n'y a pas besoin d'avoir une rétention de RAM vu que l'on ne stock pas les mesures quand il n'y a pas de client
 
+Vu qu'il n'est pas possible de réveiller le processeur par une requete, il faut que le processeur se réveille à chaque intervalle de temps pour essayer de trouver un client à proximité
 
 
