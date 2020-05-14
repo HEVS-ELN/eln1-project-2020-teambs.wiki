@@ -11,9 +11,34 @@ Vu qu'il n'est pas possible de réveiller le processeur par une requête, il fau
 Le processeur va se réveiller chaque 1 heure pour faire une mesure. 
 
 Génération d'onde carrée : Fréquence : 1 KHz, temps avant stabilité : 15 ms
-ADC : fréquence : 10 kHz, 2 channels (1 pour la tension à l'entrée de la sonde et un pour la tension à la sortie de la sonde) 
+ADC : fréquence : 100 kHz, 2 channels (1 pour la tension à l'entrée de la sonde et un pour la tension à la sortie de la sonde), 1000 mesures par channel
+
+Il y a un 3eme channel utilisé pour la batterie, mais il suffit de prendre cette mesure 1x par jour, donc c'est négligeable dans notre calcul
 
 Le tableau ci-dessous récapitule tous les éléments à prendre en compte pour le calcul de consommation : 
+
+![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/Consommation.JPG?raw=true)
+
+Stratégie de mesure : 
+
+* Temps de stabilisation : 15 ms
+* Temps nécessaire à faire toutes les mesures : 20 ms
+* Temps de calcul : 10 ms
+* Temps total pour une mesure : 45 ms
+* Sleep -> 1h
+
+-> ceci 1x par heure
+
+Boucle BLE :
+
+1. 30 sec advertise -> intervalle de 0.2 sec
+2. Client found : send data (5ms pour envoyer) + sleep 2h (il n'est pas nécessaire d'envoyer plus que chaque 2 heures l'humidité ne change pas si vite)
+3. Client not found : sleep 20 min
+
+
+
+
+
 
 
 
