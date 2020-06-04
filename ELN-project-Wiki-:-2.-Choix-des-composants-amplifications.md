@@ -4,7 +4,7 @@ Pour notre circuit, nous avons besoin de choisir une référence de tension. Nou
 
 Lien : https://www.mouser.ch/ProductDetail/?qs=QbsRYf82W3HpbHs%2FSsoyww%3D%3D
 
-Il est également d'utiliser des Ampli OP pour diminuer la tension d'entrée de notre circuit afin d'éviter l’électrolyse de l'eau, nous avons voulu rester en dessous de 200mV, et nous avons donc pris un gain de 1/10 sur notre premier ampli.
+Il est également d'utiliser des Ampli OP pour diminuer la tension d'entrée de notre circuit afin d'éviter l’électrolyse de l'eau, nous avons voulu rester en dessous de 200mV, et nous avons donc pris un gain de 2/15 sur notre premier ampli.
 
 Tout d'abord, en simulant nous nous sommes rendus compte qu'il fallait utiliser un Slew rate et un Gain bandwith assez élevé pour avoir un signal bien carré sur la sortie à mesurer. Avec un Slew rate de 4,5 V/us et un GBW de 10 Megaohms, nous avons un signal satisfaisant : 
 
