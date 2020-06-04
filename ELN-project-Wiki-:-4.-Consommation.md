@@ -19,6 +19,8 @@ Le tableau ci-dessous récapitule tous les éléments à prendre en compte pour 
 
 ![](https://github.com/HEVS-ELN/eln1-project-2020-teambs/blob/master/Consommation.JPG?raw=true)
 
+A noter qu'ici nous avons décidé de chercher une autre tension de référence qui consomme beaucoup moins que la précédente.
+
 Stratégie de mesure : 
 
 * Temps de stabilisation : 15 ms
