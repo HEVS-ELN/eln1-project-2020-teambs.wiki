@@ -37,6 +37,10 @@ Boucle BLE :
 2. Client found : send data (5ms pour envoyer) + sleep 2h (il n'est pas nécessaire d'envoyer plus que chaque 2 heures l'humidité ne change pas si vite)
 3. Client not found : sleep 20 min
 
+Après calculs (les détails se trouvent dans le rapport), on se rend compte que la batterie (CR1632) tient à peine un mois. Pour améliorer ceci, il faut ajouter un MOSFET dans notre circuit qui coupe l'alimentation de l'ampli OP et de la tension de référence lorsque l'on ne fait pas de mesure. 
+
+Avec un MOSFET, on passe de 30 jours à 6 ans et demi !!
+
 
 
 
