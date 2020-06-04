@@ -13,7 +13,7 @@ Le processeur va se réveiller chaque 1 heure pour faire une mesure.
 Génération d'onde carrée : Fréquence : 1 KHz, temps avant stabilité : 15 ms
 ADC : fréquence : 100 kHz, 2 channels (1 pour la tension à l'entrée de la sonde et un pour la tension à la sortie de la sonde), 1000 mesures par channel
 
-Il y a un 3eme channel utilisé pour la batterie, mais il suffit de prendre cette mesure 1x par jour, donc c'est négligeable dans notre calcul
+Il y a un 3eme channel utilisé pour la batterie, mais il suffit de prendre cette mesure 1x par jour, donc c'est négligeable dans notre calcul. De même pour notre 4eme channel utilisé pour la tension de référence
 
 Le tableau ci-dessous récapitule tous les éléments à prendre en compte pour le calcul de consommation : 
 
